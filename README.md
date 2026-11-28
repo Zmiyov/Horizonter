@@ -26,66 +26,6 @@ The buttons above always download the newest version
 `Horizonter-<version>-Setup.exe` for Windows). You can also pick a specific
 version from the [Releases page](https://github.com/Zmiyov/Horizonter/releases).
 
-## Installation
-
-### macOS
-
-1. Quit Lightroom Classic.
-2. Open `Horizonter-<version>.pkg` and follow the installer. No
-   administrator password is needed.
-3. If macOS says it can't verify the developer, open
-   **System Settings → Privacy & Security** and click **Open Anyway**.
-
-### Windows
-
-1. Quit Lightroom Classic.
-2. Run `Horizonter-<version>-Setup.exe`. No administrator rights are needed.
-3. If you see "Windows protected your PC", click
-   **More info → Run anyway**.
-
-Then start Lightroom Classic: the plug-in loads by itself. To check, open
-**File → Plug-in Manager…** — Horizonter should be listed and enabled.
-
-## Before first use: calibration
-
-The plug-in needs to learn once which way to rotate photos. It takes a
-couple of minutes:
-
-1. Pick 2–3 photos with a noticeable tilt (1° or more) and straighten them
-   by hand with the Crop tool, as you normally would.
-2. Select those photos and choose
-   **Library → Plug-in Extras → Calibrate from manually levelled photos**.
-3. Done. The setting is saved and covers Canon, Nikon, Pentax, Ricoh,
-   Panasonic and Olympus / OM System.
-
-If you shoot **Fujifilm** or **Leica M10-R / M11 / SL3 / Q3**, calibrate again
-separately with 1–2 photos from those cameras.
-
-To make sure everything works, select a few photos and choose
-**Show tilt angles (no changes)**: the plug-in shows the angles without
-changing anything. Compare them with what you see in the photos.
-
-## How to use
-
-Select photos in Library and open **Library → Plug-in Extras**:
-
-| Menu item | What it does |
-|---|---|
-| Show tilt angles (no changes) | Shows the tilt angles without changing anything |
-| Level horizon from sensor | Straightens the horizon |
-| Calibrate from manually levelled photos | Calibration (see above) |
-| Open Horizonter window | Opens a window with the same buttons |
-
-If Lightroom is set to Ukrainian or Russian, the menu items appear in that
-language. **Level horizon** is also in **File → Plug-in Extras**, so you can
-use it from Develop too.
-
-**The Horizonter window** can stay open while you work in Library or
-Develop. It shows how many photos are selected and remembers its position
-on screen.
-
-**Don't like the result?** Press ⌘Z (Ctrl+Z) or step back in Develop history.
-
 ## Supported cameras
 
 The plug-in only works with cameras that record their tilt angle in the file.
@@ -148,6 +88,66 @@ Windows:
 If the output has a `Roll Angle` line, the plug-in can straighten photos
 from that camera.
 </details>
+
+## Installation
+
+### macOS
+
+1. Quit Lightroom Classic.
+2. Open `Horizonter-<version>.pkg` and follow the installer. No
+   administrator password is needed.
+3. If macOS says it can't verify the developer, open
+   **System Settings → Privacy & Security** and click **Open Anyway**.
+
+### Windows
+
+1. Quit Lightroom Classic.
+2. Run `Horizonter-<version>-Setup.exe`. No administrator rights are needed.
+3. If you see "Windows protected your PC", click
+   **More info → Run anyway**.
+
+Then start Lightroom Classic: the plug-in loads by itself. To check, open
+**File → Plug-in Manager…** — Horizonter should be listed and enabled.
+
+## Before first use: calibration
+
+The plug-in needs to learn once which way to rotate photos. It takes a
+couple of minutes:
+
+1. Pick 2–3 photos with a noticeable tilt (1° or more) and straighten them
+   by hand with the Crop tool, as you normally would.
+2. Select those photos and choose
+   **Library → Plug-in Extras → Calibrate from manually levelled photos**.
+3. Done. The setting is saved and covers Canon, Nikon, Pentax, Ricoh,
+   Panasonic and Olympus / OM System.
+
+If you shoot **Fujifilm** or **Leica M10-R / M11 / SL3 / Q3**, calibrate again
+separately with 1–2 photos from those cameras.
+
+To make sure everything works, select a few photos and choose
+**Show tilt angles (no changes)**: the plug-in shows the angles without
+changing anything. Compare them with what you see in the photos.
+
+## How to use
+
+Select photos in Library and open **Library → Plug-in Extras**:
+
+| Menu item | What it does |
+|---|---|
+| Show tilt angles (no changes) | Shows the tilt angles without changing anything |
+| Level horizon from sensor | Straightens the horizon |
+| Calibrate from manually levelled photos | Calibration (see above) |
+| Open Horizonter window | Opens a window with the same buttons |
+
+If Lightroom is set to Ukrainian or Russian, the menu items appear in that
+language. **Level horizon** is also in **File → Plug-in Extras**, so you can
+use it from Develop too.
+
+**The Horizonter window** can stay open while you work in Library or
+Develop. It shows how many photos are selected and remembers its position
+on screen.
+
+**Don't like the result?** Press ⌘Z (Ctrl+Z) or step back in Develop history.
 
 ## Settings
 
