@@ -1,6 +1,14 @@
 # Horizonter for Lightroom Classic
 
-Horizonter straightens tilted horizons in one click. Many cameras record
+[**English**](README.md) · [Українська](README.uk.md)
+
+<p>
+  <a href="https://github.com/Zmiyov/Horizonter/releases/latest/download/Horizonter-macOS.pkg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download%20for-macOS-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  &nbsp;
+  <a href="https://github.com/Zmiyov/Horizonter/releases/latest/download/Horizonter-Windows-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+</p>
+
+Free. Horizonter straightens tilted horizons in one click. Many cameras record
 their electronic level reading in the RAW file — how far the camera was
 tilted when you took the shot. The plug-in reads that value and rotates
 the photo by the right amount (**Crop → Angle**).
@@ -13,12 +21,10 @@ the photo by the right amount (**Crop → Angle**).
 Requires **Lightroom Classic** on macOS or Windows. The cloud-based
 Lightroom doesn't support plug-ins.
 
-## Download
-
-**[→ Download the latest version](https://github.com/Zmiyov/Horizonter/releases/latest)** — free.
-
-- **macOS**: `Horizonter-<version>.pkg`
-- **Windows**: `Horizonter-<version>-Setup.exe`
+The buttons above always download the newest version
+(`Horizonter-<version>.pkg` for macOS,
+`Horizonter-<version>-Setup.exe` for Windows). You can also pick a specific
+version from the [Releases page](https://github.com/Zmiyov/Horizonter/releases).
 
 ## Installation
 
